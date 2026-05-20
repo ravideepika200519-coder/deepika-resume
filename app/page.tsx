@@ -1,65 +1,162 @@
-import Image from "next/image";
+export default function ResumePage() {
+  const skills = [
+    "Next.js",
+    "HTML",
+    " CSS",
+    "JAVA",
+    "NEXT JS",
+    "PYTHON",
+  ];
 
-export default function Home() {
+  const projects = [
+    "Online Rental Car Booking System",
+  ];
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="min-h-screen bg-gray-100 py-10 px-4">
+      <div className="max-w-5xl mx-auto bg-white shadow-2xl rounded-2xl overflow-hidden">
+        {/* Header */}
+        <div className="bg-slate-900 text-white p-8">
+          <h1 className="text-4xl font-bold">deepika</h1>
+
+          <p className="text-lg mt-2 text-gray-300">
+            Student
           </p>
+
+          <div className="mt-4 grid md:grid-cols-2 gap-2 text-sm">
+            <p>📍 namakal, Tamil Nadu, India</p>
+            <p>📧 ravideepika200519@gmail.com</p>
+            <p>📞 +91 7358586212</p>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        {/* Body */}
+        <div className="grid md:grid-cols-3">
+          {/* Left Sidebar */}
+          <aside className="bg-gray-50 p-6 border-r">
+            {/* Skills */}
+            <section>
+              <h2 className="text-xl font-semibold mb-4 border-b pb-2">
+                Skills
+              </h2>
+
+              <div className="space-y-3">
+                {skills.map((skill) => (
+                  <div
+                    key={skill}
+                    className="bg-slate-900 text-white px-3 py-2 rounded-lg text-sm"
+                  >
+                    {skill}
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* Education */}
+            <section className="mt-10">
+              <h2 className="text-xl font-semibold mb-4 border-b pb-2">
+                Education
+              </h2>
+
+              <h3 className="font
+              
+              -semibold">Diploma</h3>
+              <p className="text-sm text-gray-600">
+                Computer Science / Information Technology
+              </p>
+            </section>
+
+            {/* Languages */}
+            <section className="mt-10">
+              <h2 className="text-xl font-semibold mb-4 border-b pb-2">
+                Languages
+              </h2>
+
+              <ul className="space-y-2 text-sm">
+                <li>✅ English</li>
+                <li>✅ Tamil</li>
+              </ul>
+            </section>
+          </aside>
+
+          {/* Main Content */}
+          <section className="md:col-span-2 p-8">
+            {/* Profile */}
+            <section>
+              <h2 className="text-2xl font-bold mb-4 text-slate-900">
+                Profile
+              </h2>
+
+              <p className="text-gray-700 leading-7">
+                Passionate student and aspiring full-stack developer with knowledge in
+                Next.js, React, Tailwind CSS, and web application development.
+                Interested in building modern websites, learning new technologies,
+                and developing real-world software projects.
+              </p>
+            </section>
+
+            {/* Experience */}
+            <section className="mt-10">
+              <h2 className="text-2xl font-bold mb-6 text-slate-900">
+                Experience
+              </h2>
+
+              <div className="space-y-8">
+
+
+                <div>
+                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                    <h3 className="text-xl font-semibold">
+                      Next JS Developer
+                    </h3>
+                  </div>
+
+                  <p className="text-blue-600 font-medium">
+                    Intern
+                  </p>
+
+                  <ul className="list-disc ml-6 mt-3 text-gray-700 space-y-2">
+                    <li>
+                      Built a simple e-commerce website using Next.js and Tailwind CSS.
+                    </li>
+
+                    <li>
+                      Developed product listing, cart, and responsive user interface features.
+                    </li>
+
+                    <li>
+                      Learned API integration and modern frontend development concepts.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            {/* Projects */}
+            <section className="mt-10">
+              <h2 className="text-2xl font-bold mb-6 text-slate-900">
+                Projects
+              </h2>
+
+              <div className="grid md:grid-cols-2 gap-5">
+                {projects.map((project) => (
+                  <div
+                    key={project}
+                    className="border rounded-xl p-5 hover:shadow-lg transition bg-white"
+                  >
+                    <h3 className="font-semibold text-lg">{project}</h3>
+
+                    <p className="text-sm text-gray-600 mt-2">
+                      Developed using Next.js, TypeScript, Tailwind CSS, APIs,
+                      and cloud infrastructure.
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          </section>
         </div>
-      </main>
-    </div>
+      </div>
+    </main>
   );
 }
