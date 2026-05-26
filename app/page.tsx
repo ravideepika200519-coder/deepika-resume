@@ -1,50 +1,72 @@
 export default function ResumePage() {
   const skills = [
     "Next.js",
+    "React.js",
     "HTML",
-    " CSS",
-    "JAVA",
-    "NEXT JS",
-    "PYTHON",
+    "CSS",
+    "JavaScript",
+    "Java",
+    "Python",
+    "Tailwind CSS",
   ];
 
   const projects = [
-    "Online Rental Car Booking System",
+    {
+      title: "Online Rental Car Booking System",
+      desc: "Developed a responsive car rental booking website with booking features and modern UI.",
+    },
+    {
+      title: "E-Commerce Website",
+      desc: "Built a responsive shopping website using Next.js and Tailwind CSS.",
+    },
   ];
 
   return (
-    <main className="min-h-screen bg-gray-100 py-10 px-4">
-      <div className="max-w-5xl mx-auto bg-white shadow-2xl rounded-2xl overflow-hidden">
+    <main className="min-h-screen bg-[#dce9ff] py-10 px-4">
+      <div className="max-w-6xl mx-auto bg-white rounded-3xl overflow-hidden shadow-2xl">
+        
         {/* Header */}
-        <div className="bg-slate-900 text-white p-8">
-          <h1 className="text-4xl font-bold">deepika</h1>
+        <div className="bg-gradient-to-r from-blue-900 to-blue-500 text-white p-10">
+          <h1 className="text-6xl font-extrabold tracking-wide uppercase">
+            Deepika
+          </h1>
 
-          <p className="text-lg mt-2 text-gray-300">
+          <p className="text-2xl mt-4 text-blue-100">
             Student
           </p>
 
-          <div className="mt-4 grid md:grid-cols-2 gap-2 text-sm">
-            <p>📍 namakal, Tamil Nadu, India</p>
-            <p>📧 ravideepika200519@gmail.com</p>
-            <p>📞 +91 7358586212</p>
+          <div className="grid md:grid-cols-2 gap-4 mt-8">
+            <div className="bg-blue-700/30 px-6 py-4 rounded-2xl">
+              📍 Namakkal, Tamil Nadu, India
+            </div>
+
+            <div className="bg-pink-600/40 px-6 py-4 rounded-2xl">
+              📧 ravideepika200519@gmail.com
+            </div>
+
+            <div className="bg-blue-700/30 px-6 py-4 rounded-2xl">
+              📞 +91 7358586212
+            </div>
           </div>
         </div>
 
         {/* Body */}
         <div className="grid md:grid-cols-3">
-          {/* Left Sidebar */}
-          <aside className="bg-gray-50 p-6 border-r">
+          
+          {/* Left Side */}
+          <aside className="bg-[#eef3fb] p-8">
+            
             {/* Skills */}
             <section>
-              <h2 className="text-xl font-semibold mb-4 border-b pb-2">
+              <h2 className="text-5xl font-bold text-blue-900 mb-6">
                 Skills
               </h2>
 
-              <div className="space-y-3">
+              <div className="space-y-4">
                 {skills.map((skill) => (
                   <div
                     key={skill}
-                    className="bg-slate-900 text-white px-3 py-2 rounded-lg text-sm"
+                    className="bg-gradient-to-r from-blue-700 to-blue-500 text-white px-5 py-4 rounded-2xl font-semibold shadow-lg"
                   >
                     {skill}
                   </div>
@@ -53,102 +75,103 @@ export default function ResumePage() {
             </section>
 
             {/* Education */}
-            <section className="mt-10">
-              <h2 className="text-xl font-semibold mb-4 border-b pb-2">
+            <section className="mt-16">
+              <h2 className="text-5xl font-bold text-pink-800 mb-6">
                 Education
               </h2>
 
-              <h3 className="font
-              
-              -semibold">Diploma</h3>
-              <p className="text-sm text-gray-600">
-                Computer Science / Information Technology
-              </p>
+              <div className="bg-white rounded-2xl p-5 shadow">
+                <h3 className="text-xl font-bold text-gray-800">
+                  Diploma in Computer Science
+                </h3>
+
+                <p className="text-gray-600 mt-2">
+                  2024 - 2027
+                </p>
+              </div>
             </section>
 
             {/* Languages */}
-            <section className="mt-10">
-              <h2 className="text-xl font-semibold mb-4 border-b pb-2">
+            <section className="mt-16">
+              <h2 className="text-5xl font-bold text-blue-900 mb-6">
                 Languages
               </h2>
 
-              <ul className="space-y-2 text-sm">
-                <li>✅ English</li>
-                <li>✅ Tamil</li>
-              </ul>
+              <div className="bg-white rounded-2xl p-5 shadow space-y-2">
+                <p>✅ Tamil</p>
+                <p>✅ English</p>
+              </div>
             </section>
           </aside>
 
-          {/* Main Content */}
-          <section className="md:col-span-2 p-8">
+          {/* Right Side */}
+          <section className="md:col-span-2 p-10 bg-[#f8f8f8]">
+            
             {/* Profile */}
             <section>
-              <h2 className="text-2xl font-bold mb-4 text-slate-900">
+              <h2 className="text-6xl font-bold text-blue-900 mb-6">
                 Profile
               </h2>
 
-              <p className="text-gray-700 leading-7">
-                Passionate student and aspiring full-stack developer with knowledge in
-                Next.js, React, Tailwind CSS, and web application development.
-                Interested in building modern websites, learning new technologies,
-                and developing real-world software projects.
-              </p>
+              <div className="bg-[#eef3fb] rounded-3xl p-8 shadow">
+                <p className="text-gray-700 leading-10 text-lg">
+                  Passionate student and aspiring full-stack developer with
+                  knowledge in Next.js, React.js, Tailwind CSS, and modern
+                  web application development. Interested in building
+                  responsive websites and learning advanced technologies.
+                </p>
+              </div>
             </section>
 
             {/* Experience */}
-            <section className="mt-10">
-              <h2 className="text-2xl font-bold mb-6 text-slate-900">
+            <section className="mt-16">
+              <h2 className="text-6xl font-bold text-blue-900 mb-6">
                 Experience
               </h2>
 
-              <div className="space-y-8">
+              <div className="bg-[#eef3fb] rounded-3xl p-8 shadow">
+                <h3 className="text-4xl font-bold text-slate-900">
+                  Next JS Developer
+                </h3>
 
+                <p className="text-pink-700 font-semibold mt-3 text-lg">
+                  Internship
+                </p>
 
-                <div>
-                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-                    <h3 className="text-xl font-semibold">
-                      Next JS Developer
-                    </h3>
-                  </div>
+                <ul className="list-disc ml-8 mt-6 space-y-4 text-gray-700 text-lg">
+                  <li>
+                    Built responsive web applications using Next.js.
+                  </li>
 
-                  <p className="text-blue-600 font-medium">
-                    Intern
-                  </p>
+                  <li>
+                    Developed e-commerce and portfolio websites.
+                  </li>
 
-                  <ul className="list-disc ml-6 mt-3 text-gray-700 space-y-2">
-                    <li>
-                      Built a simple e-commerce website using Next.js and Tailwind CSS.
-                    </li>
-
-                    <li>
-                      Developed product listing, cart, and responsive user interface features.
-                    </li>
-
-                    <li>
-                      Learned API integration and modern frontend development concepts.
-                    </li>
-                  </ul>
-                </div>
+                  <li>
+                    Learned Tailwind CSS and frontend concepts.
+                  </li>
+                </ul>
               </div>
             </section>
 
             {/* Projects */}
-            <section className="mt-10">
-              <h2 className="text-2xl font-bold mb-6 text-slate-900">
+            <section className="mt-16">
+              <h2 className="text-6xl font-bold text-blue-900 mb-6">
                 Projects
               </h2>
 
-              <div className="grid md:grid-cols-2 gap-5">
+              <div className="grid md:grid-cols-2 gap-6">
                 {projects.map((project) => (
                   <div
-                    key={project}
-                    className="border rounded-xl p-5 hover:shadow-lg transition bg-white"
+                    key={project.title}
+                    className="bg-[#eef3fb] rounded-3xl p-6 shadow hover:shadow-2xl transition"
                   >
-                    <h3 className="font-semibold text-lg">{project}</h3>
+                    <h3 className="text-2xl font-bold text-slate-900">
+                      {project.title}
+                    </h3>
 
-                    <p className="text-sm text-gray-600 mt-2">
-                      Developed using Next.js, TypeScript, Tailwind CSS, APIs,
-                      and cloud infrastructure.
+                    <p className="text-gray-700 mt-4 leading-8">
+                      {project.desc}
                     </p>
                   </div>
                 ))}
